@@ -4,11 +4,11 @@
 
 export const siteInfo = {
   name: 'Aathreyasa Law Chambers', 
-  advocateName: 'Adv. SSSV Jaganadha Rao',
-  tagline: ' [District Court / Visakhapatnam]',
-  phoneDisplay: '[+91 9848352810]',
+  advocateName: 'Adv. SSSV Jagannadha Rao',
+  tagline: ' Visakhapatnam',
+  phoneDisplay: '+91 9848352810',
   whatsappNumber: '919848352810', // country code + number, digits only, no + or spaces
-  office: '[Muralinagar, Madhavadhara, Visakhapatnam, Andhra Pradesh 530007, Visakhapatnam]',
+  office: 'Muralinagar, Madhavadhara, Visakhapatnam, Andhra Pradesh 530007.',
   hours: 'Mon–Sat, 8 AM – 10 PM',
     instagramUrl: 'https://www.instagram.com/jagannadharao_advocate?dmpr=d3NvaXM0bXNmbm9i',
   linkedinUrl: 'https://www.linkedin.com/in/s-s-s-v-jagannadharao-8939b2298?utm_source=share_via&utm_content=profile&utm_medium=member_android',
@@ -19,7 +19,7 @@ export const stats = [
   { value: '23+', label: 'Years of practice' },
   { value: '200+', label: 'Matters handled' },
   { value: '190+', label: 'Satisfied clients' },
-  { value: '24 hrs', label: 'Typical response time' },
+  { value: '6-7 hrs', label: 'Typical response time' },
 ];
 
 export const practiceAreas = [
@@ -38,7 +38,7 @@ export const practiceAreas = [
 
 export const aboutPoints = [
   'Enrolled with the Vishakapatnam Bar Council',
-  'Appeared before  Supreme Court, AP High court, New delhi,Vishakapatnam, Srikakulam,Rajamundry and many more....',
+  'Appeared before  Vishakapatnam,Srikakulam,Rajamundry,AP High court,Telegana High Court,Calcutta High Court,National Commission-New Delhi and many more....',
   'Clear discussion of fees before work begins',
   'Regular updates at every stage of your matter',
 ];
@@ -52,8 +52,9 @@ export const steps = [
 
 // Photos for the slideshow. Put the image files in public/slides/.
 export const gallery = [
-  { src: '/slides/office.jpeg', alt: 'Reception area of the advocate office', caption: 'Rajahmundry' },
+  { src: '/slides/library.png', alt: 'Reception area of the advocate office', caption: 'High Court Of Andhra Pradesh' },
   { src: '/slides/court.jpeg', alt: 'Advocate presenting arguments in court', caption: 'Malkajgiri And Ranga Reddy Districts' },
+  { src: '/slides/office.jpeg', alt: 'Law library with case books', caption: 'Rajahmundry' },
   { src: '/slides/consultation.jpeg', alt: 'Client consultation meeting', caption: 'New Delhi' },
-  { src: '/slides/library.png', alt: 'Law library with case books', caption: 'High Court Of Andhra Pradesh' },
+  
 ];
