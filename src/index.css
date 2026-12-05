@@ -211,7 +211,8 @@ footer .container { display: flex; justify-content: space-between; flex-wrap: wr
 
    /* Show the whole 2nd and 3rd photos without cropping */
 .slide:nth-child(1) img,
-.slide:nth-child(3) img {
+.slide:nth-child(3) img,
+.slide:nth-child(4) img{
   object-fit: contain;
 }
 
