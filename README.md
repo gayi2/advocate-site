@@ -1,16 +1,104 @@
-# React + Vite
+# Aathreya & Associates – Advocate Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A professional website for a legal practice, designed to establish an online presence and provide visitors with information about civil and criminal law services.
 
-Currently, two official plugins are available:
+🔗 **Live Website:** https://aathreyasa-website.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Project Overview
 
-## React Compiler
+Aathreya & Associates is a web development project focused on creating a professional digital presence for an advocate's legal practice.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The project aims to provide a clear, accessible, and professional interface through which visitors can explore the legal practice and access relevant information.
 
-## Expanding the ESLint configuration
+## 🎯 Project Objectives
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Build a professional online presence for a legal practice.
+- Present legal practice information through a structured website.
+- Create a clean and user-friendly browsing experience.
+- Develop a responsive interface for different screen sizes.
+- Deploy the website for public access.
+
+## 🛠️ Tech Stack
+
+> Update this section to match the actual technologies used in the project.
+
+- **Frontend:** React.js (if used)
+- **Styling:** CSS3
+- **Programming Language:** JavaScript
+- **Development Environment:** Visual Studio Code
+- **Version Control:** Git and GitHub
+- **Deployment:** Netlify
+
+## ✨ Key Highlights
+
+- Professional legal website design.
+- Dedicated online presence for civil and criminal law practice.
+- Structured presentation of website content.
+- Public deployment through Netlify.
+
+## 🚀 Live Demo
+
+Visit the deployed website:
+
+https://aathreyasa-website.netlify.app/
+
+## 💻 Run Locally
+
+Follow these steps to run the project on your local machine.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/gayi2/advocate-site.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd advocate-site
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the website.
+
+## 📂 Project Structure
+
+```text
+advocate-site/
+├── public/
+├── src/
+│   ├── data/
+│   ├── index.css
+│   └── ...
+├── package.json
+└── README.md
+```
+
+*The structure above is illustrative; adjust it to match the actual repository.*
+
+## 🌐 Deployment
+
+The website is deployed using Netlify and is accessible publicly.
+
+Live URL: https://aathreyasa-website.netlify.app/
+
+## 👩‍💻 Developer
+
+**Developed by:** Bala Gayatri
+
+**GitHub:** https://github.com/gayi2
+
+---
+
+⭐ If you find this project interesting, feel free to explore the live website and source code.
