@@ -22,7 +22,7 @@ The project aims to provide a clear, accessible, and professional interface thro
 
 > Update this section to match the actual technologies used in the project.
 
-- **Frontend:** React.js (if used)
+- **Frontend:** React.js 
 - **Styling:** CSS3
 - **Programming Language:** JavaScript
 - **Development Environment:** Visual Studio Code
