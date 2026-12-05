@@ -56,5 +56,8 @@ export const gallery = [
   { src: '/slides/court.jpeg', alt: 'Advocate presenting arguments in court', caption: 'Malkajgiri And Ranga Reddy Districts' },
   { src: '/slides/office.jpeg', alt: 'Law library with case books', caption: 'Rajahmundry' },
   { src: '/slides/consultation.jpeg', alt: 'Client consultation meeting', caption: 'New Delhi' },
+  { src: '/slides/newto add.jpeg', alt: 'Client consultation meeting', caption: 'Commissioner office, Vishakapatnam' },
+  { src: '/slides/newtoadd 2.jpeg', alt: 'Client consultation meeting', caption: 'High Court of Andhra Pradesh' },
+  { src: '/slides/new3.jpeg', alt: 'Client consultation meeting', caption: 'At office' },
   
 ];
